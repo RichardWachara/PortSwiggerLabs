@@ -32,7 +32,7 @@ From the exercise we can do two things:
 2. Create a script that does this manual for us.
 
 ### 1. Collecting Information
-From the results of the payload we can see there are several users of the system. But the most interesting once
+* From the results of the payload we can see there are several users of the system. But the most interesting once
 are those with the access to a bin/bash and they include: 
      - root
      - peter
@@ -41,9 +41,10 @@ are those with the access to a bin/bash and they include:
      - academy
 
 ### 1. Create a script
-In this case we will use python to create a script that can automate our process of finding the payload.
+* In this case we will use python to create a script that can automate our process of finding the payload.
 
-We need the script to
+* We need the script to:
+
      - send a get request to the vulnerable URL with a simple payload,
      - iterate through the payload until we get the file content of /etc/passwd
      - Display both the payload and the content of /etc/passwd
